@@ -12,6 +12,7 @@ import Com.DemowebShop_POM.NewAddress_Page;
 public class TC_001_User_Is_Able_To_Address_Or_Not_Test extends BaseTest {
 	@Test
 	public void addAddress() throws EncryptedDocumentException, IOException, InterruptedException {
+		System.out.println("Add address");
 		webDriverUtil.javaScriptClick(driver, homePage.getAddressesBtn());
 
 		Addresses_Page AddressPage = new Addresses_Page(driver);
